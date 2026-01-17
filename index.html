@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio นักเรียนมัธยมปลาย</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #f8fafc;
+      --text: #0f172a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; }
+    header p { margin-top: .5rem; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      list-style: none;
+      padding: .75rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 3rem 1rem;
+    }
+    section h2 {
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1.25rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #e5e7eb;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="home">
+  <h1>Portfolio สมัครเข้ามหาวิทยาลัย</h1>
+  <p>นักเรียนมัธยมปลาย | สายเทคโนโลยีสารสนเทศ (IT)</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">ประวัติ</a></li>
+    <li><a href="#interest">แรงบันดาลใจ</a></li>
+    <li><a href="#skills">ทักษะ</a></li>
+    <li><a href="#works">ผลงาน</a></li>
+    <li><a href="#activities">กิจกรรม</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTwpqbJrUDjPgt81n0cisScs3OVXKRPYoqg&s"alt="profile" width="50px"
+  <h2>ประวัติส่วนตัวและการศึกษา</h2>
+  <p>
+    ชื่อ–สกุล: นายภูปกรณ์ สุวรรณอัตถ์<br>
+    กำลังศึกษาอยู่ระดับชั้นมัธยมศึกษาตอนปลาย<br>
+    แผนการเรียน: วิทย์–คณิต / เทคโนโลยี<br>
+    สนใจศึกษาต่อด้านเทคโนโลยีสารสนเทศ
+  </p>
+</section>
+
+<section id="interest">
+  <h2>แรงบันดาลใจและความสนใจด้าน IT</h2>
+  <p>
+    มีความสนใจด้านเทคโนโลยีสารสนเทศ เนื่องจากเทคโนโลยีสามารถนำมาแก้ไขปัญหาและพัฒนาสังคมได้
+    เริ่มต้นจากการเรียนรู้การใช้คอมพิวเตอร์และการเขียนโปรแกรมเบื้องต้น
+  </p>
+</section>
+
+<section id="skills">
+  <h2>ทักษะและความรู้</h2>
+  <div class="grid">
+    <div class="card">💻 เขียนโปรแกรม<br>HTML, CSS, Python</div>
+    <div class="card">🧠 การคิดวิเคราะห์และแก้ปัญหา</div>
+    <div class="card">🛠 การใช้ซอฟต์แวร์สำนักงาน</div>
+    <div class="card">📚 การเรียนรู้ด้วยตนเอง</div>
+  </div>
+</section>
+
+<section id="works">
+  <h2>ผลงานและโครงงาน</h2>
+  <div class="grid">
+    <div class="card">เว็บไซต์ Portfolio ส่วนตัว</div>
+    <div class="card">โครงงานคอมพิวเตอร์ในรายวิชา</div>
+    <div class="card">โปรแกรมพื้นฐานด้วย Python</div>
+  </div>
+</section>
+
+<section id="activities">
+  <h2>กิจกรรมและรางวัล</h2>
+  <ul>
+    <li>เข้าร่วมค่ายคอมพิวเตอร์ / ค่าย IT</li>
+    <li>อบรมออนไลน์ด้านการเขียนโปรแกรม</li>
+    <li>กิจกรรมที่เกี่ยวข้องกับเทคโนโลยี</li>
+  </ul>
+</section>
+
+<footer>
+  © 2026 Portfolio นักเรียนมัธยมปลาย | ใช้สมัครเข้ามหาวิทยาลัย
+</footer>
+
+</body>
+</html>
